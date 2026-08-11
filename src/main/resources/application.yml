@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: hisabdo-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/hisabdo_db
+    username: root
+    password: change_me
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+jwt:
+  secret: change_this_secret_in_production
+  access-token-expiry-ms: 900000      # 15 min
+  refresh-token-expiry-ms: 604800000  # 7 days

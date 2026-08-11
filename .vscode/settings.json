@@ -1,0 +1,11 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "maven.executable.preferMavenWrapper": false,
+  "java.jdt.ls.java.home": null,
+  "files.exclude": {
+    "**/target": true,
+    "**/.git": true
+  },
+  "spring-boot.ls.problem.application-properties.enabled": true
+}
